@@ -1,22 +1,12 @@
-let userLink = "";
+const container = document.getElementById("container");
 
-const setLinkBtn = document.getElementById("setLink");
-const goToLinkBtn = document.getElementById("goToLink");
+container.addEventListener("click", function (event) {
 
-setLinkBtn.addEventListener("click", () => {
-    const input = prompt("Enter a URL (example: https://google.com)");
+    if (event.target.tagName === "BUTTON") {
+        const buttonNumber = event.target.dataset.btn;
 
-    if (input) {
-        userLink = input;
-        console.log("Saved link:", userLink);
-    }
-});
-
-goToLinkBtn.addEventListener("click", () => {
-    if (!userLink) {
-        alert("Please enter a link first!");
-        return;
+        console.log(`You clicked button ${buttonNumber}`);
+        alert(`You clicked button ${buttonNumber}`);
     }
 
-    window.open(userLink, "_blank");
 });

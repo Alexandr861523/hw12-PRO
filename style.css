@@ -4,6 +4,12 @@ body {
     margin-top: 50px;
 }
 
+#container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
 button {
     padding: 12px 20px;
     margin: 10px;
